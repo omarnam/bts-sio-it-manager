@@ -1,2 +1,1 @@
-CREATE DATABASE IF NOT EXISTS it_manager CHARACTER SET utf8mb4;
-USE it_manager;
+
